@@ -1,0 +1,58 @@
+<!-- The structure for this template is code adapted from https://cs.nyu.edu/~deigen/depth/ -->
+<!-- Please site this website if made public -->
+<HTML>
+<HEAD>
+<title>Determining Physical Hardware Limits for CNN-Based Pediatric Pneumonia Detection in Chest Radiographs</title>
+<LINK REL="stylesheet" HREF="style.css">
+</HEAD>
+<BODY bgcolor="white">
+<center>
+<h2>Determining Physical Hardware Limits for CNN-Based Pediatric Pneumonia Detection in Chest Radiographs</h2>
+<h3>Kailey Christensen</h3>
+<h4>
+kailey.christensen<!-- x -->@<!-- -->duke.<!-- h -->edu
+</h4>
+<p>
+<table border=0 width="25%">
+<tr>
+<!-- Provide link to your paper below -->
+<td align="center"><a href="Christensen_BMEFinalPaper.pdf"><font size="+1">Paper PDF</font></a>
+</tr>
+</table>
+
+<!-- Provide link to your "teaser figure - this should summarize your findings at a glace" -->
+<p>
+<img src="fig1.jpg" width="60%">
+<p>
+<table width="80%">
+<tr><td align="left">
+<p>
+AI diagnostic tools hold significant promise in regions where medical expertise is limited, but their reliability depends heavily on the quality of the imaging hardware they are used with. This study investigates whether models trained on high-quality hospital X-rays remain accurate when deployed on lower-cost, portable machines common in resource-limited settings. To test this, realistic imaging effects such as blur, reduced resolution, and noise were simulated, and a CNN was stress-tested across a range of conditions. The results show that while the model is surprisingly resilient to blur and lower resolution, it fails dramatically under low-dose conditions, where quantum noise causes it to misclassify nearly every patient as having pneumonia. Importantly, standard performance metrics often hide these failures, giving a false sense of reliability. These findings highlight that hardware limitations, not just model design, can determine whether AI systems are safe and effective in real-world deployment. 
+
+
+<p>
+
+<!-- Provide link to your write-up -->
+<tr><td align="left">
+Paper:
+<ul>
+<li><a href="Christensen_BMEFinalPaper.pdf"><font size="+1">Paper PDF</font></a>
+</ul>
+
+<tr><td align="left">
+Code and Data:
+<ul>
+<li>Code: <a href="https://github.com/kchristensen1089/bme548project.git" target="_blank">
+GitHub Repository
+</a>
+<li>Dataset: <a href="https://zenodo.org/records/10519652" target="_blank">
+MedMNIST v2 (224x224)
+</a>
+</ul>
+
+</table>
+</center>
+
+
+
+</BODY>
